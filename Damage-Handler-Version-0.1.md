@@ -9,3 +9,8 @@ Clash Mechanic - When two weapons collide(Shields and off-hands are considered w
 
 Overwhelming Force - If a force is greater than the resistance put against it depending on the magnitude the following could occur. If the force is slightly greater the block will simply be broken giving the attacker an opportunity to strike. If the force is somewhat greater the block will be broken and the entity will be sent sliding back. If the force overwhelms the resistance the entity will be sent flying back, temporarily disabling any actions until the entity recovers.
 NOTE - This will also function to make larger bosses an enemy that should not be blocked. While it may mitigate any damage received the player will be incapacitated if the force is too great, giving the boss a chance to follow up and ultimately damage/kill the player.
+
+Armor(Player and Enemy) - **Armor is the closest the player will have to a traditional life bar.** Armor pieces will have a rating similar to resistance. For each piece of armor the player will gain an armor point dependent on the pieces rating. The entity must receive a force greater than the armor point in "queue" in order for that point to be destroyed. Once all armor points are destroyed then the player will be vulnerable to attacks. 
+
+SUBJECT TO CHANGE - ARMOR DAMAGE WILL EFFECT THE POINT WITH THE LEAST RESISTANCE FIRST
+
