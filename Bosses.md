@@ -1,0 +1,3 @@
+Premise - Bosses will be challenging enemies with visible life-bar/hit-points. Killing a boss will offer rewards and/or upgrades. Bosses will be considerably more intelligent than mob enemies, possibly reacting to how the player acts. 
+
+Phases - Some bosses may have multiple phases that change move sets, speed, and damage. Once the player deals enough damage to the boss to initiate a new phase an animation will take over player control and update the boss phase. This animation can be a soft execute or a simple transition animation.
