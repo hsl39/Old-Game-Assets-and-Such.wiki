@@ -1,7 +1,7 @@
 Force vs Resistance
 
 Premise - Every weapon will have two stats, Force and Resistance. Force is the amount of "damage" a weapon can deal. Resistance is the mitigation of force through the Clash mechanic. 
-Note - Larger enemies and Bosses may have use more force than the player could possibly resist; if the player has a max force of 10 a boss may exceed that and deal attacks with 15 force. The player can still block attacks, but will be unable to completely mitigate said force.
+Note - Larger enemies and Bosses may use more force than the player could possibly resist; if the player has a max force of 10 a boss may exceed that and deal attacks with 15 force. The player can still block attacks, but will be unable to completely mitigate said force.
 
 Force - Force will function as Max Force. A weapon will contain a max force, and the actions associated with said weapon will either reduce or take a percentage of the force. A heavy strike may utilize maximum force, but a light strike may utilize 50% of force.
 
