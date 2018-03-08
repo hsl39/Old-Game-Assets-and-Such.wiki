@@ -1,1 +1,1 @@
-Welcome to the Game wiki!
+Game Documentation on various components 
