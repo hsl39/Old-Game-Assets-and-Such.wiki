@@ -1,3 +1,5 @@
+
+***
 Derived from character class
 
 Controls:
@@ -7,6 +9,8 @@ Right Trigger- Pressed = Heavy Attack, Charged = Special Attack
 Left Trigger- Held = Shield, timed for parry or too long
 
 Right Bumper- Pressed = Light Attack
+
+***
 
 Left Bumper- Pressed = 
 
